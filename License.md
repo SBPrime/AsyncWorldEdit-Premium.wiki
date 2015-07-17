@@ -1,7 +1,6 @@
 # The AsyncWorldEdit
-------------------
 
-I. AsyncWorldEdit Premium license:
+##I. AsyncWorldEdit Premium license:
 
 AsyncWorldEdit Premium is a commercial version of AsyncWorldEdit. This software 
 has been sublicensed by the software original author according to p7 of
@@ -37,7 +36,7 @@ ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-#II. AsyncWorldEdit main license:
+##II. AsyncWorldEdit main license:
 
 AsyncWorldEdit a performance improvement plugin for Minecraft WorldEdit plugin.
 Copyright (c) 2014, SBPrime <https://github.com/SBPrime/>
@@ -78,7 +77,7 @@ ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-#III. MetricsLite code license.
+##III. MetricsLite code license.
 
 This plugin contains MetricsLite code. That is released under different license
 then mentioned in par. II. Therefore it does not fall under the terms of license 
@@ -109,3 +108,110 @@ ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 The views and conclusions contained in the software and documentation are those of the
 authors and contributors and should not be interpreted as representing official policies,
 either expressed or implied, of anybody else.
+
+#The AsyncWorldEdit Injector
+
+##I. AsyncWorldEdit Premium license:
+AsyncWorldEdit Premium is a commercial version of AsyncWorldEdit. This software
+has been sublicensed by the software original author according to p7 of
+AsyncWorldEdit license.
+
+AsyncWorldEdit Premium - donation version of AsyncWorldEdit, a performance
+improvement plugin for Minecraft WorldEdit plugin.
+
+Copyright (c) 2015, SBPrime <https://github.com/SBPrime/>
+
+All rights reserved.
+
+1. You may:
+   install and use AsyncWorldEdit in accordance with the Software documentation
+   and pursuant to the terms and conditions of this license
+2. You may not:
+   sell, redistribute, encumber, give, lend, rent, lease, sublicense, or otherwise
+   transfer Software, or any portions of Software, to anyone without the prior
+   written consent of Licensor
+3. The original author of the software is allowed to change the license
+4. The original author of the software is allowed to sublicense the software
+   or its parts using any license terms he sees fit.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND
+ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+##II. AsyncWorldEdit main license:
+
+AsyncWorldEdit a performance improvement plugin for Minecraft WorldEdit plugin.
+Copyright (c) 2014, SBPrime <https://github.com/SBPrime/>
+Copyright (c) AsyncWorldEdit contributors
+
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted free of charge provided that the following
+conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution,
+3. Redistributions of source code, with or without modification, in any form
+   other then free of charge is not allowed,
+4. Redistributions in binary form in any form other then free of charge is
+   not allowed.
+5. Any derived work based on or containing parts of this software must reproduce
+   the above copyright notice, this list of conditions and the following
+   disclaimer in the documentation and/or other materials provided with the
+   derived work.
+6. The original author of the software is allowed to change the license
+   terms or the entire license of the software as he sees fit.
+7. The original author of the software is allowed to sublicense the software
+   or its parts using any license terms he sees fit.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND
+ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+##III. Modified WorldEdit code license.
+This plugin contains modified WorldEdit code. That is released under GNU Lesser
+General Public License. Therefore the classes:
+* com.sk89q.worldedit.EditSession,
+* com.sk89q.worldedit.command.FlattenedClipboardTransform,
+* com.sk89q.worldedit.command.ScriptingCommands,
+* com.sk89q.worldedit.command.SchematicCommands,
+* com.sk89q.worldedit.function.operation.Operations,
+
+do not fall under the terms of license from par. II.
+
+License for mentioned classes:
+
+WorldEdit, a Minecraft world manipulation toolkit
+Copyright (C) sk89q <http://www.sk89q.com>
+Copyright (C) WorldEdit team and contributors
+
+This program is free software: you can redistribute it and/or modify it
+under the terms of the GNU Lesser General Public License as published by the
+Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT
+ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License
+for more details.
+
+You should have received a copy of the GNU Lesser General Public License
+along with this program. If not, see <http://www.gnu.org/licenses/>.
