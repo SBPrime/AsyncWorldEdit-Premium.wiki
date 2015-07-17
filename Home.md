@@ -53,7 +53,7 @@ The premium version of AsyncWorldEdit is a direct continuation of AsyncWorldEdit
 This plugin does not provide auto update feature it only nags the server owner's when there's an update. To disable this feature set **checkVersion** to _false_ in the config. Alternatively you can remove the **AWE.admin.version** permission node if you don't want to receive update information.
 
 # I'm still experiencing lag!
-[Read](https://github.com/SBPrime/AsyncWorldEdit/wiki/Lag/)
+[Read](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki/Lag)
 
 # Direct Chunk API
 This version of the plugin contains a new super fast world editing feature. It is based on direct chunk data access. It allows you to copy large pieces of the map instantly. Currently the Direct Chunk API supports **Spigot 1.8R3 API** (**Spigot 1.8.7**). Support for additional versions will be added in future versions. 
@@ -83,16 +83,19 @@ If a plugin stopped working after installing AsyncWorldEdit please contact me. I
 [Roadmap](ADD_PAGE)
 
 # Plugin API
-[Plugin API](ADD_PAGE)
+[Plugin API](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki/API)
 
 # Commands
-[Commands page](ADD_PAGE)
+[Commands page](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki/Commands)
 
 # Permissions
 [Permissions page](ADD_PAGE)
 
 # Configuration
-[Configuration page](ADD_PAGE)
+[Configuration page](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki/Configuration)
+
+# Changelog
+[Configuration page](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki/Changelog)
 
 # Dependencies
 This plugin depends on:
