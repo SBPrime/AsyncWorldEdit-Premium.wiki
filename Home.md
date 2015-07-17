@@ -80,7 +80,7 @@ Adding additional ram resulted in increase of the maximum number of queued block
 If a plugin stopped working after installing AsyncWorldEdit please contact me. I'll try to help.
 
 # Roadmap
-[Roadmap](ADD_PAGE)
+[Roadmap](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki/Roadmap)
 
 # Plugin API
 [Plugin API](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki/API)
@@ -89,7 +89,7 @@ If a plugin stopped working after installing AsyncWorldEdit please contact me. I
 [Commands page](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki/Commands)
 
 # Permissions
-[Permissions page](ADD_PAGE)
+[Permissions page](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki/Permissions)
 
 # Configuration
 [Configuration page](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki/Configuration)
