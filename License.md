@@ -1,4 +1,4 @@
-The AsyncWorldEdit
+# The AsyncWorldEdit
 ------------------
 
 I. AsyncWorldEdit Premium license:
@@ -37,7 +37,7 @@ ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-II. AsyncWorldEdit main license:
+#II. AsyncWorldEdit main license:
 
 AsyncWorldEdit a performance improvement plugin for Minecraft WorldEdit plugin.
 Copyright (c) 2014, SBPrime <https://github.com/SBPrime/>
@@ -78,7 +78,8 @@ ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-III. MetricsLite code license.
+#III. MetricsLite code license.
+
 This plugin contains MetricsLite code. That is released under different license
 then mentioned in par. II. Therefore it does not fall under the terms of license 
 from par. II.
