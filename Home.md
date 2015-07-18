@@ -33,7 +33,7 @@ To install the plugin simply follow those steps:
 1. Follow the installation instruction from the regular version.
 
 # AsyncWorldEdit vs AsyncWorldEdit Premium
-The premium version of AsyncWorldEdit is a direct continuation of AsyncWorldEdit. In addition to all the features that you can fin in AsyncWorldEdit you get:
+The premium version of AsyncWorldEdit is a direct continuation of AsyncWorldEdit. In addition to all the features that you can find in AsyncWorldEdit you get:
 * Better memory management,
 * Automatic configuration update,
 * No more holes if your player reaches exceeds the maximum number of queued blocks,
