@@ -13,7 +13,7 @@ To install the plugin simply follow those steps:
 
 1. download and install [WorldEdit](http://dev.bukkit.org/server-mods/worldedit/)
 1. buy the plugin on [spigotmc.org](http://spigotmc.org)
-1. download the [plugin](THE_RESOURCE_URL)
+1. download the [plugin](https://www.spigotmc.org/resources/asyncworldedit-premium.9661/)
 1. to enable blocks loggin and blocks access control download [BlocksHub](https://github.com/SBPrime/BlocksHub/releases)
 1. if you are using [PlotMe](https://www.spigotmc.org/resources/plotme-official.2131/) older then 0.17 and want to enable the PlotMeFix put AsyncWorldEdit-PlotMe* in your plugins folder. Use the jar that's for your PlotMe version!
 1. if you want to use additional progress display put the appropriate bridge for your progress display plugin
