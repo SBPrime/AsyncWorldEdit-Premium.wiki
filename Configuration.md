@@ -23,7 +23,12 @@ This section contains the list of WorldEdit functions that won't be run in async
 
 # BlocksHub
 * **logBlocks** - enable blocks logging using blocks hub
-* **checkAccess** - enable blocks access control using blocks hub
+* **access** - this section contains the configuration for blocks hub access controller
+* **isEnabled** - is the access control enabled
+* **allowNull** - allow block placing for NULL players (usually bad plugin)
+* **allowUnknown** - allow block placing for Unknown Player (edits requested by other plugins)
+* **allowConsole** - allow block placing from Console (usually done by third party plugins)
+* **allowOffline** - allow block placing for offline players (in conflict with **cleanOnLogout**)
 
 #Permission groups
 * **permissionGroups** - root node containing all the permission groups. All the groups need to by entered as child nodes of this one.
@@ -47,7 +52,7 @@ This section contains the list of WorldEdit functions that won't be run in async
 
 # Sample
     awe:
-      version: 4
+      version: 5
       rendering:
         interval: 15
         talk-interval: 10
@@ -61,7 +66,12 @@ This section contains the list of WorldEdit functions that won't be run in async
       strings: "english.yml"
       blocksHub:
         logBlocks: true
-        checkAccess: false
+        access:
+          isEnabled: false
+          allowNull: false
+          allowUnknown: true
+          allowConsole: true
+          allowOffline: false             
       permissionGroups:
         default:
           isDefault: true
