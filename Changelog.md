@@ -8,6 +8,7 @@
  * Fixed handling of offline players on access control
  * Fixed handling of offline players on log block
  * Fixed handling of offline players on progress display
+ * Updated configuration
 * 3.0.1
  * Restored version checker
  * Version checker now uses Spigot API
