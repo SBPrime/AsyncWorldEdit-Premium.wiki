@@ -1,6 +1,10 @@
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki)
 
 ## AsyncWorldEdit 3.x
+* 3.0.3 - Fixed chunk update
+ * Fixed empty chunk flush
+ * Fixed nether and end chunk data handling
+ * Added chunk relight command
 * 3.0.2 - Fixed blocks hub integration
  * Fixed handling of fake players on access control
  * Fixed handling of fake players on log block
