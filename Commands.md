@@ -136,7 +136,7 @@ The direct chunk manipulation commands should be in this format: **/chunk <comma
 
 **Warning:** _//chunk_ and _/chunk_ is a different command.
 
-## **Relight selected chunks
+## **Relight selected chunks**
 This command is used to force light recalculation for selected chunks
 
 **Permissions used by the command:** 
