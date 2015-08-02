@@ -5,7 +5,6 @@ This page contains all features that are planed for future versions.
 ## 3.1.0
 * Support for BlocksHub in DirectChunk API
 * Support for mask in DirectChunk API
-* Add chunk relight command
 
 ## 3.2.0
 * Support for older spigot API's for DirectChunk API
