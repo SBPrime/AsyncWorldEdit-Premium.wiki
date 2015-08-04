@@ -30,6 +30,10 @@ This section contains the list of WorldEdit functions that won't be run in async
 * **allowConsole** - allow block placing from Console (usually done by third party plugins)
 * **allowOffline** - allow block placing for offline players (in conflict with **cleanOnLogout**)
 
+#Permissions
+* **opHasAll** - override the permission manager and give access to all permissions to OPs
+* **disableQueueBypass** - disable the global queue bypass. The player queue bypass ignores this option.
+
 #Permission groups
 * **permissionGroups** - root node containing all the permission groups. All the groups need to by entered as child nodes of this one.
 * **isDefault** - is this group default. If a user does not have any __AWE.Groups.x__ permission node this group is assigned. If a group does not define any of the group configuration parameters the default group entry value will by used.
@@ -71,7 +75,10 @@ This section contains the list of WorldEdit functions that won't be run in async
           allowNull: false
           allowUnknown: true
           allowConsole: true
-          allowOffline: false             
+          allowOffline: false     
+      permissions:
+        opHasAll: true
+        disableQueueBypass: true        
       permissionGroups:
         default:
           isDefault: true
