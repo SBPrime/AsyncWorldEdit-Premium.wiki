@@ -56,7 +56,7 @@ This section contains the list of WorldEdit functions that won't be run in async
 
 # Sample
     awe:
-      version: 5
+      version: 6
       rendering:
         interval: 15
         talk-interval: 10
