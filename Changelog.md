@@ -1,6 +1,12 @@
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki)
 
 ## AsyncWorldEdit 3.x
+* 3.0.4 - Dispatcher fix
+ * New algorithm for safe operation detection
+ * Fixed position to chunk calculation
+ * Added global queue bypass disable option
+ * Added disable all perms for OPs override
+ * Native API refactoring
 * 3.0.3 - Fixed chunk update
  * Fixed empty chunk flush
  * Fixed nether and end chunk data handling
