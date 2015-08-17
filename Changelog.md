@@ -1,6 +1,16 @@
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki)
 
 ## AsyncWorldEdit 3.x
+* 3.1.0 - Masks and BlocksHub
+ * Optimization of memory usage by ChunkAPI
+ * Fixed Direct Chunk API entity handling (rear warning on the console)
+ * Fixed rear bug when chunk does not get set using DirectChunk API
+ * Minor changes to Direct Chunk API
+ * Added direct world files parsing (currently only anvil)
+ * Added direct chunk replace command
+ * Added mask support for direct chunk api
+ * Added BlocksHub support for direct chunk api (logging and access control)
+ * Added basic DirectChunk WorldEdit Extent
 * 3.0.4 - Dispatcher fix
  * New algorithm for safe operation detection
  * Fixed position to chunk calculation
