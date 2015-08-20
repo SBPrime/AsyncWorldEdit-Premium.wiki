@@ -175,6 +175,21 @@ Set the selected area to blocks
 
 _/chunk set stone,glowstone -f
 
+## **Replace selected chunks** 
+Set selected chunks that match the provided mask
+
+**Permissions used by the command:** 
+* awe.excommands.chunk.replace
+
+**Usage:** /chunk replace [from] <pattern> [-w]
+* _from_ - the Mask definition to use for matching blocks
+* _pattern_ - the WorldEdit block pattern
+* _-w_ - expand the selected region to entire world
+
+**Sample:**
+
+_/chunk replace dirt stone,glowstone
+ 
 ## **Fill selected chunks to current chunk** 
 Copies the chunk that the player is currently in to selected chunks
 
