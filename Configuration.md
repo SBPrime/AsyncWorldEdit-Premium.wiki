@@ -22,8 +22,11 @@ This section contains the list of WorldEdit functions that won't be run in async
 * **strings** - the messages file name
 
 # BlocksHub
-* **logBlocks** - enable blocks logging using blocks hub
-* **access** - this section contains the configuration for blocks hub access controller
+## Block change logging (log)
+* **isEnabled** - is the block change logging enabled enabled
+* **isDcEnabled** - is the block change logging enabled enabled for DirectChunk commands
+
+## Block access configuration (access)
 * **isEnabled** - is the access control enabled
 * **allowNull** - allow block placing for NULL players (usually bad plugin)
 * **allowUnknown** - allow block placing for Unknown Player (edits requested by other plugins)
@@ -69,7 +72,9 @@ This section contains the list of WorldEdit functions that won't be run in async
       physicsFreez: true
       strings: "english.yml"
       blocksHub:
-        logBlocks: true
+        log:
+          isEnabled: true
+          isDcEnabled: false
         access:
           isEnabled: false
           allowNull: false
