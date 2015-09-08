@@ -1,6 +1,9 @@
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki)
 
 ## AsyncWorldEdit 3.x
+* 3.1.1 - "Light and Memory"
+ * Fixed chunk relight command
+ * Added server running out of memory detection
 * 3.1.0 - Masks and BlocksHub
  * Optimization of memory usage by ChunkAPI
  * Fixed Direct Chunk API entity handling (rear warning on the console)
