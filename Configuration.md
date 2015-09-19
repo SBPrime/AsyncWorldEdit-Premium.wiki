@@ -5,6 +5,7 @@ This section contains parameters for configuring the block placer.
 * **interval** - number of ticks to wait between block drawing runs (for current bukkit version 1 tick = 1/20s)
 * **talk-interval** - how often the player should be informed of block placing progress (time in ticks = talk-interval * interval)
 * **queue-max-size** - maximum number of entries in AWE queue.
+* **minimum-memory** - minumum free memory (in kilobytes) When the server memory runs below this value all operations are going to cancel. Use -1 for no limit
 
 # Dispatcher
 This section controls the task dispatcher. Since the dispatcher runs each tick it is important to configure it correctly.
@@ -59,11 +60,12 @@ This section contains the list of WorldEdit functions that won't be run in async
 
 # Sample
     awe:
-      version: 6
+      version: 8
       rendering:
         interval: 15
         talk-interval: 10
         queue-max-size: 10000000
+        minimum-memory: 200000
       dispatcher:      
         max-jobs: 2000
         max-idle-runs: 200
@@ -71,6 +73,7 @@ This section contains the list of WorldEdit functions that won't be run in async
       checkVersion: true
       physicsFreez: true
       strings: "english.yml"
+      debug: false
       blocksHub:
         log:
           isEnabled: true
