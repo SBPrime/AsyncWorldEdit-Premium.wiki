@@ -5,7 +5,7 @@ This section contains parameters for configuring the block placer.
 * **interval** - number of ticks to wait between block drawing runs (for current bukkit version 1 tick = 1/20s)
 * **talk-interval** - how often the player should be informed of block placing progress (time in ticks = talk-interval * interval)
 * **queue-max-size** - maximum number of entries in AWE queue.
-* **minimum-memory** - minumum free memory (in kilobytes) When the server memory runs below this value all operations are going to cancel. Use -1 for no limit
+* **minimum-memory** - minumum free memory (in kilobytes) When the server memory runs below this value all operations are going to stop. Use -1 for no limit
 
 # Dispatcher
 This section controls the task dispatcher. Since the dispatcher runs each tick it is important to configure it correctly.
