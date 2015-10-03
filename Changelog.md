@@ -1,6 +1,11 @@
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki)
 
 ## AsyncWorldEdit 3.x
+* 3.2.0 - "API & fixes"
+ * Added final version of API
+ * Added hard/soft limit for free memory
+ * Added hard/soft limit for block on the global queue
+ * Removed the undo job limit
 * 3.1.1 - "Light and Memory"
  * Fixed chunk relight command
  * Added server running out of memory detection
