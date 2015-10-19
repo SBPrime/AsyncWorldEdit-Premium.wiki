@@ -1,6 +1,19 @@
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki)
 
 ## AsyncWorldEdit 3.x
+* 3.2.2
+ * Fixed speed calculation (NaN)
+ * Fixed bukkit scheduler memory leak
+ * Fixed changeset injector
+ * Fixed multiple UNDO/REDO
+ * Fixed player entry restore on relogin
+ * Added force GC run when server is low on memory
+ * Added disable undo option
+ * Use global counters instead of per group counters in groups
+ * Moved purge and cancel to async 
+* 3.2.1
+ * Fixed server timeout when adding tasks from main thread
+ * Added same message display cooldown
 * 3.2.0 - "API & fixes"
  * Added final version of API
  * Added hard/soft limit for free memory
