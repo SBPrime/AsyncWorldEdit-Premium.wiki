@@ -2,7 +2,7 @@ This page contains all features that are planed for future versions.
 
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki)
 
-## 3.2.0
+## 3.3.0
 * Support for older spigot API's for DirectChunk API
 
 ## Future
