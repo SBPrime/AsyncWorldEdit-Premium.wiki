@@ -6,6 +6,9 @@ The permissions contains information about all permission nodes used by AsyncWor
 * **AWE.user.jobs** - this node allows the use of **Jobs** command
 * **AWE.user.purge** - this node allows the use of **Purge** command
 * **AWE.user.cancel** - this node allows the use of **Cancel** command
+* **AWE.user.speed.view** - this node allow the use to view his block placing speed
+* **AWE.user.speed.change** - this node allow the use to change his block placing speed
+* **AWE.user.messages.change** - this node allow the use to turn on/off one of the messaging systems for himself
 * **AWE.Groups.GroupName** - assigns the user to group _GroupName_. If a player has multiple group permission nodes the last one defined in the configuration file is used. If no group permission node is assigned the default group is used
 
 
@@ -27,6 +30,14 @@ Those permission nodes should by given only to administrators.
 ## AWE mode
 * **AWE.user.mode.change** - Allow the user to toggle AWE on or off for himself
 * **AWE.admin.mode.change** - Allow the user to toggle AWE on or off for other players
+
+## Block placing speed
+* **AWE.admin.speed.view** - this node allow to view his block placing speed for specific user
+* **AWE.admin.speed.change** - this node allow to change his block placing speed for specific user
+
+## Messaging system
+* **AWE.admin.messages.change** - this node allow the use to turn on/off one of the messaging systems for specific user
+* **AWE.admin.messages.override** - this node allow the use to turn on a messaging system even if its off in the config.
 
 # Extended commands
 ## Shematic
