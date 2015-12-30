@@ -1,6 +1,19 @@
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki)
 
 ## AsyncWorldEdit 3.x
+* 3.2.3
+ * Added support for WorldEdit snapshot 3409
+ * Added support to disable async for brushes
+ * Added support for async smooth command
+ * Added minimum number of blocks to start displaying the progress bar
+ * players can toggle on/off the progress bar, chat progress messages and the AWE messages
+ * slightly changed the API (If you are not using the IPlayerEntry you should be ok).
+ * players can slow down their block placing speed
+ * new "replace & keep data command"
+ * Additional filters in class scanner
+ * Optimization of physics watch
+ * Autoupdate no longer spams chat when AWE is updated
+ * Fixed some NBT handling
 * 3.2.2
  * Fixed speed calculation (NaN)
  * Fixed bukkit scheduler memory leak
