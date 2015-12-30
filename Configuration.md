@@ -4,10 +4,14 @@
 This section contains parameters for configuring the block placer.
 * **interval** - number of ticks to wait between block drawing runs (for current bukkit version 1 tick = 1/20s)
 * **talk-interval** - how often the player should be informed of block placing progress (time in ticks = talk-interval * interval)
+* **talk-cooldown** - number of seconds to repeat the same message
 * **queue-max-size-soft** - the limit of blocks on the global queue until AWE allows adding new blocks after the **queue-max-size-hard** is reached.
 * **queue-max-size-hard** - maximum number of entries in AWE queue.
-* **minimum-memory-hard** - minumum free memory (in kilobytes) When the server memory runs below this value all operations are going to stop. Use -1 for no limit
-* **minimum-memory-soft** - minumum free memory (in kilobytes) needed on the server after the hard limit is reached to allow new block queuing.
+
+# Memory
+* **minimumHard** - minumum free memory (in kilobytes) When the server memory runs below this value all operations are going to stop. Use -1 for no limit
+* **minimumSoft** - minumum free memory (in kilobytes) needed on the server after the hard limit is reached to allow new block queuing.
+* **gcTimeout** - force GC to run each X miliseconds (-1 - disable) when memory is low. **Warning:** if this is not handled correctly it can lead to TPS drop and timeouts!
 
 # Dispatcher
 This section controls the task dispatcher. Since the dispatcher runs each tick it is important to configure it correctly.
@@ -23,6 +27,7 @@ This section contains the list of WorldEdit functions that won't be run in async
 * **checkVersion** - disable or enable checking if you are running the latest version
 * **physicsFreez** - enable the physics freeze when placing blocks (only in the edited area). Stops blocks from falling and liquids from flowing
 * **strings** - the messages file name
+* **forceFlushBlocks** - maximum number of blocks in queue mode before AWE forces block placing. Use -1 to disable force flush.
 
 # BlocksHub
 ## Block change logging (log)
@@ -46,6 +51,7 @@ This section contains the list of WorldEdit functions that won't be run in async
 * **maxJobs** - maximum number of jobs the player can queue
 * **cleanOnLogout** - enable or disable auto cancelation of loging out player
 * **defaultMode** - the default mode of AWE plugin (_on_ or _off_). If this is set to _off_ AWE will by off for players until he/she executes the **toggle on** command.
+* **disableUndo** - disables the WorldEdit undo for the permission group
 
 ## Renderer
 * **blocks** - number of blocks placed in each drawing package, use -1 for no limit
@@ -57,23 +63,28 @@ This section contains the list of WorldEdit functions that won't be run in async
 
 ##Messages
 * **progress-bar** - Use the BarAPI to display the progress
+* **progress-bar-min** - Minimum number of blocks on the queue to display the progress bar
 * **progress-chat** - Send text progress messages
 * **talkative** - enable or disable detailed messages send to the players
 
 # Sample
     awe:
-      version: 9
+      version: 11
       rendering:
         interval: 15
         talk-interval: 10
+        talk-cooldown: 5
         queue-max-size-hard: 10000000
-        queue-max-size=soft: 5000000
-        minimum-memory-hard: 200000
-        minimum-memory-soft: 400000
+        queue-max-size-soft: 5000000
+      memory:
+        minimumHard: 200000
+        minimumSoft: 400000
+        gcTimeout: 10000
       dispatcher:      
         max-jobs: 2000
         max-idle-runs: 200
         max-time: 20
+      forceFlushBlocks: 100000
       checkVersion: true
       physicsFreez: true
       strings: "english.yml"
@@ -97,6 +108,7 @@ This section contains the list of WorldEdit functions that won't be run in async
           maxJobs: 1
           cleanOnLogout: true
           defaultMode: on
+          disableUndo: false
           renderer:
             blocks: 10000
             time: 40
@@ -105,7 +117,8 @@ This section contains the list of WorldEdit functions that won't be run in async
             limit-soft: 250000
           messages:
             progress-bar: true
-            progress-chat: true
+            progress-bar-min: 100
+            progress-chat: true            
             talkative: true
         vip:
           isDefault: false 
