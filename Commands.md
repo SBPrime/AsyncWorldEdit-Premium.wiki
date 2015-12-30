@@ -79,7 +79,6 @@ Cancel a specified job for used. If no user name is used it cancels the job for 
 _/awe Purge u:herobrine_ 1 - Cancel job #1 for user herobrine.
 
 
-
 ## **Toggle** 
 Toggle AsyncWorldEdit operations on or off for calling player (specified player)
 
@@ -95,6 +94,59 @@ Toggle AsyncWorldEdit operations on or off for calling player (specified player)
 _/awe Toggle u:herobrine_ - Change AWE mode for user herobrine
 
 _/awe Toggle on_ - Toggle AWE mode on for the calling player
+
+
+## **Speed** 
+View or change the block placing speed for calling player (specified player)
+
+**Permissions used by the command:** 
+* AWE.user.speed.view
+* AWE.user.speed.change
+* AWE.admin.speed.change
+
+**Usage:** Speed [[u:<userName>] <newSpeed>]
+* _u:userName_ - the name of the player.
+* _newSpeed_ - new block placing speed (can't exceed the value from permission group), use <= 0 for group default.
+
+**Sample:**
+
+_/awe Speed u:herobrine_ - View block placing speed for user herobrine
+
+_/awe Speed 10_ - Set block placing speed to 10 for calling player
+
+
+## **Messages** 
+Allows to toggle on/off a messaging system for calling player (specified player)
+
+**Permissions used by the command:** 
+* AWE.user.messages.change
+* AWE.admin.messages.override
+* AWE.admin.messages.change
+
+**Usage:** Messages [u:<userName>] <systemName> [on|off]
+* _u:userName_ - the name of the player.
+* _systemName_ - the messaging system (CHAT, BAR, TALKATIVE)
+
+**Sample:**
+
+_/awe Messages u:herobrine_ BAR off - Turn off the progress bar for user herobrine
+
+# **ReplaceNd** 
+Replace blocks in selected area and keep the data
+
+**Permissions used by the command:** 
+* worldedit.region.replace
+
+**Usage:** /replacend [<from>] <to>
+* _from_ - the from block pattern.
+* _format_ - the to block pattern
+
+**Aliases:** _/rend_, _/repnd_
+
+**Sample:**
+
+_/replacend oak_stairs stone_stairs
+
 
 # **Schematic commands**
 AsyncWorldEdit adds two additional schematic commands to WorldEdit. 
