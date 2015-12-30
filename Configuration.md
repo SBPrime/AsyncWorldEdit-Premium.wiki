@@ -67,6 +67,67 @@ This section contains the list of WorldEdit functions that won't be run in async
 * **progress-chat** - Send text progress messages
 * **talkative** - enable or disable detailed messages send to the players
 
+# List of all WorldEdit operations:
+ * undo
+ * redo
+ * fillXZ
+ * removeAbove
+ * removeBelow
+ * removeNear
+ * setBlocks
+ * replaceBlocks
+ * makeCuboidFaces
+ * makeCuboidWalls
+ * overlayCuboidBlocks
+ * naturalizeCuboidBlocks
+ * stackCuboidRegion
+ * moveCuboidRegion
+ * drainArea
+ * fixLiquid
+ * makeCylinder
+ * makeSphere
+ * makePyramid
+ * thaw
+ * simulateSnow
+ * green
+ * makePumpkinPatches
+ * makeForest
+ * makeShape
+ * deformRegion
+ * hollowOutRegion
+ * paste
+ * copy
+ * cut
+ * regenerate
+ * center
+ * drawLine
+ * drawSpline
+ * makeBiomeShape
+ * forest
+ * flora
+ * setBiome
+ * loadSchematic
+ * saveSchematic
+ * craftScript
+ * makeFaces
+ * makeWalls
+ * overlayBlocks
+ * naturalizeBlocks
+ * stackRegion
+ * moveRegion
+ * schematicInfo
+ * placeSchematic
+ * chunkSet
+ * chunkClear
+ * chunkFill
+ * chunkClone
+ * chunkPaste
+ * chunkCopy
+ * chunkRelight
+ * brush
+ * smooth
+
+
 # Sample
     awe:
       version: 11
