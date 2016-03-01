@@ -13,4 +13,3 @@ This page contains all features that are planed for future versions.
 * Add support for pasting the entire world
 * Add village and other native structure generator
 * Add support for biome editing using DC API
-* Add option to store the undo data on disk instead in ram
