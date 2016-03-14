@@ -3,35 +3,35 @@
 # Server side lag
 Your server might lag (when using AWE) mainly because of:
 
-1. To high _blocks_ value in renderer
-1. To high _time_ value in renderer
-1. To low _interval_ value in interval
-1. To high _max-time_ value in dispatcher
-1. Connection to slow
+1. Too high _blocks_ value in renderer
+1. Too high _time_ value in renderer
+1. Too low _interval_ value in interval
+1. Too high _max-time_ value in dispatcher
+1. Connection too slow
 1. Not enough RAM
-1. To slow CPU (Physics freeze)
+1. Too slow CPU (Physics freeze)
 1. Block loggers
 1. Block access controller
 
-## To high _blocks_ value
-Each time AWE performs an block placing operation it places a certain amount of blocks (_blocks_ for each permission group). If this value is to large the server spends to much time at placing blocks (sending to clients, saving to disks etc.). To eliminate lag caused by to many blocks changed in a package you should lower the _blocks_ values.
+## Too high _blocks_ value
+Each time AWE performs an block placing operation it places a certain amount of blocks (_blocks_ for each permission group). If this value is to large the server spends too much time at placing blocks (sending to clients, saving to disks etc.). To eliminate lag caused by too many blocks changed in a package you should lower the _blocks_ values.
 
 For a low end server you should not go over the 1000 to 2000 for each group (2000 to 4000 in total). For a high end server you could go up to 50000 in total.
 
-## To high _time_ value
-Each time AWE performs an block placing operation it keeps placing the blocks until the allowed time is spent (_time_ for each permission group). If this value is to large the server spends to much time at placing blocks (sending to clients, saving to disks etc.). To eliminate lag caused by to high block placing time you should lower the _time_ values.
+## Too high _time_ value
+Each time AWE performs an block placing operation it keeps placing the blocks until the allowed time is spent (_time_ for each permission group). If this value is too large the server spends too much time at placing blocks (sending to clients, saving to disks etc.). To eliminate lag caused by to high block placing time you should lower the _time_ values.
 
-## To low _interval_ value
+## Too low _interval_ value
 Even if you have a low number of block being processed in each AWE package it still might cause your server to lag. Sometimes its best to leave the _blocks_ and _blocks-vip_ values on a higher value and increase the _interval_ value. This value is used to determine how often AWE places blocks on the map. If your server lags because of the map changing to often you should increase the _interval_ value.
 
 For a low end server an optimal value is larger then 30 (placing blocks each 1.5s).
 
-## To high _max-time_ value in dispatcher
+## Too high _max-time_ value in dispatcher
 Each time AsyncWorldEdit needs to read data from the map it tries to do it in async mode. Sometimes it is not possible, in those situations AsyncWorldEdit queues those operations on the dispatcher. The dispatcher is a high priority thread therefore if there are multiple safe operations queued and you set up the allowed time to a high value you might experience lag.
 
 I would not recommend changing of the _max-time_ value. 
 
-## Connection to slow
+## Connection too slow
 Each time a chunk changes the server needs to send it to all the players. If you do large world edits that affect multiple chunks you could max out your Internet connection. To fix this issue you could increase the _interval_ value. You also could lower the number of blocks changed each interval (_blocks_).
 
 ## Not enough RAM
@@ -43,7 +43,7 @@ There are few thing you can do:
 1. Get more RAM!
 1. Remove plugins from your server
 1. Lower the number of allowed players
-1. Lower  the _queue-limit-hard_, _queue-limit-soft_ and _queue-max-size_ in AWE config
+1. Lower the _queue-limit-hard_, _queue-limit-soft_ and _queue-max-size_ in AWE config
 1. Disable physics freeze
 
 ## Physics freeze
@@ -60,7 +60,7 @@ The block access control is handled through my other plugin [BlocksHub](http://d
 If your server does not require block access control (WorldEdit is not available to all players) or you are using world edit only on PlotMe worlds (plot me handles block access much differently and it work right out of the box without the block access control enabled) you don't need to enable this function. Although if you are running an open creative world that has safe zones you should consider using this option.
 
 # Client side lag
-Although your server may not experience TPS drop your players might experience client side lag. Those lags are caused by chunk updates being send to the client. Chunk updates can cause the client to lag or even crash because of high bandwidth usage or high CPU usage. You can try reducing the client side lag by increasing the _interval_ value in the config file. The higher this value gets the less often AWE edits the world therefore the chunks get updated less. You could also play with the _blocks_ value.
+Although your server may not experience TPS drop your players might experience client side lag. Those lags are caused by chunk updates being sent to the client. Chunk updates can cause the client to lag or even crash because of high bandwidth usage or high CPU usage. You can try reducing the client side lag by increasing the _interval_ value in the config file. The higher this value gets the less often AWE edits the world therefore the chunks get updated less. You could also play with the _blocks_ value.
 
 # Quick tips:
 1. Try lowering the _blocks_ value
