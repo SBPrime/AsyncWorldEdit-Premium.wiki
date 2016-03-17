@@ -1,6 +1,24 @@
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki)
 
 ## AsyncWorldEdit 3.x
+* 3.3.2
+ * Fixed disk undo not releasing streams from stream manager
+ * Fixed total free memory calculation (use free and the amount that it can grow)
+* 3.3.1
+ * Fixed injector not loading when AWE is installed for the first time
+ * Added stream manager to fix "to many open files" error
+* 3.3.0
+ * Automatic injector installer
+ * Automatic bridge plugin installer (you need to enable them)
+ * Memory monitoring for undo
+ * Undo low memory rules
+ * Undo toggle command
+ * Undo disk storage
+ * Version checker moved to async thread
+ * Fixed physics freeze
+ * Fixed chunk copy not respecting YAW/PITCH
+ * Fixed chunk edit causing chest corruption
+ * Code cleanup
 * 3.2.3
  * Added support for WorldEdit snapshot 3409
  * Added support to disable async for brushes
