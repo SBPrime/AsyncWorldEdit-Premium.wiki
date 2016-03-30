@@ -1,6 +1,10 @@
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki)
 
 ## AsyncWorldEdit 3.x
+* 3.3.3
+ * Changed how native API is supported (external libs)
+ * Added support for MC1.9R3 API
+ * Fixed inventory mode
 * 3.3.2
  * Fixed disk undo not releasing streams from stream manager
  * Fixed total free memory calculation (use free and the amount that it can grow)
