@@ -2,10 +2,8 @@ This page contains all features that are planed for future versions.
 
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki)
 
-## 3.3.0
-* Support for older spigot API's for DirectChunk API
-
 ## Future
+* Support for older spigot API's for DirectChunk API
 * Direct chunk API extent (partially done in 3.1.0)
 * Limit the number size of WorldEdit operations per AsyncWorldEdit group
 * Limit the size of undo queue per AsyncWorldEdit group
