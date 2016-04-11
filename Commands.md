@@ -273,5 +273,7 @@ Copies the WorldEdit clipboard to the world using direct chunk api
 * awe.excommands.chunk.paste
 
 **Usage:** /chunk paste [-a] [-l]
+
 _-a_ - Ignore the air blocks
-_-l_ - Do not recalculate the block lighting (much faster paste)
+
+_-l_ - Force block lighting recalculation
