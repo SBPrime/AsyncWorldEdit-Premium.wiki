@@ -1,6 +1,9 @@
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki)
 
 ## AsyncWorldEdit 3.x
+* 3.3.4
+ * Fixed Cauldron injector detection
+ * Fied regen undo data storage
 * 3.3.3 - MC1.9R3 API
  * Changed how native API is supported (external libs)
  * Added support for MC1.9R3 API
