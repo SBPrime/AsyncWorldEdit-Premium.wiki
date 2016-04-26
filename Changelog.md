@@ -1,6 +1,17 @@
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki)
 
 ## AsyncWorldEdit 3.x
+* 3.3.6 - Undo speedup
+ * New undo disk storage save
+ * New undo disk storage load
+* 3.3.5
+ * Fixed undo disk storage not loading undo data
+ * Fixed undo disk storage ignoring not saved data
+ * Fixed undo wait on low memory error
+ * Added undo loading message
+ * Added disk undo storage clean on logout
+ * Added WorldEdit block bag ignoring setBlock status (fixes bug with BlocksHub protection)
+ * Added injector version detection
 * 3.3.4
  * Fixed Cauldron injector detection
  * Fied regen undo data storage
