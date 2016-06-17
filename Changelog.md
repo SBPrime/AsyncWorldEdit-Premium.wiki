@@ -1,6 +1,28 @@
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki)
 
 ## AsyncWorldEdit 3.x
+* 3.3.10
+ * Fixed detection if safe operation can be executed on async thread (should fix concurrent chunk modification in spigot 1.9.4)
+ * Better conversion from chunk->position position->chunk
+ * Fixed handling entities without UUIDs (mostly from schematics) in DirectChunk API
+ * Fixed handling of block ID higher then 127 in DirectChunkAPI Spigot 1.9r1 and 1.9r2 adapters
+ * New API without Bukkit API references
+ * Rewrite of the inner works of the plugin to support different platforms
+* 3.3.9
+ * Added support for Spigot 1.9r2 native API (1.9.4)
+* 3.3.8
+ * Fixed area pickax
+ * Fixed configuration system ignoring removed nodes
+ * Added support for "worldedit.anyblock" permission
+* 3.3.7
+ * Rewrite of undo disk storage
+ * Fixed typo in debug message
+ * Fixed AsyncWorldEdit plugins loading
+ * Changed how undo files clean is working
+ * Added force remove player session on logout in config
+ * Added support for WorldEdit tools
+ * Added support block limit in AsyncWorldEdit permission groups(*)
+ * Added support disallowed blocks in AsyncWorldEdit permission groups(*)
 * 3.3.6 - Undo speedup
  * New undo disk storage save
  * New undo disk storage load
