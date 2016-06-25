@@ -1,10 +1,13 @@
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki)
 
 ## In repo (next release)
-* Fixed plugin reload
-* Added undo size per permission group
+
 
 ## AsyncWorldEdit 3.x
+* 3.3.12
+ * Fixed plugin reload
+ * Added undo size per permission group
+ * Updated the injected classes to latest WorldEdit version
 * 3.3.11
  * Added support for MC1.10r1 API
  * Added direct chunk commands to API
