@@ -1,6 +1,16 @@
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki)
 
+## In repo (next release)
+* Fixed plugin reload
+* Added undo size per permission group
+
 ## AsyncWorldEdit 3.x
+* 3.3.11
+ * Added support for MC1.10r1 API
+ * Added direct chunk commands to API
+ * Disable DirectChunk commands if the native API is not known
+ * Fixed fast action detecting if chunk is loaded
+ * Further refactoring of inner code to support more platforms
 * 3.3.10
  * Fixed detection if safe operation can be executed on async thread (should fix concurrent chunk modification in spigot 1.9.4)
  * Better conversion from chunk->position position->chunk
