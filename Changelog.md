@@ -4,6 +4,42 @@
 
 
 ## AsyncWorldEdit 3.x
+* 3.4.2
+ * Fixed chunk load detection
+ * New undo file format
+ * Native stream serializer/deserializer
+ * Cache stream for loading data
+ * Added undo compression
+ * Stream manager (counts references to streams)
+ * Fixed undo corruption when the same undo file is reused while loading
+ * Process undos immediately instead of loading the undo
+ * Added undo entry index (uses var int)
+ * Added DC api relight configuration
+ * Added default light level for new sections (DC API)
+ * Added light emission level for setting blocks (DC API)
+ * Added emission light support for DC API
+ * Added automatic, async light calculation for DC API
+ * Added support for biomes in DC API
+ * New version of chunk relight command
+ * Refactoring of the DC API implementation
+ * Fixed entities not showing when using DC API
+ * New set biome chunk command
+ * Fixed handling of MaxBlockChnageException
+ * Fixed black lists not using the WorldEdit lists when no black list defined
+* 3.4.1
+ * Fixed move operations
+ * Undo optimization
+ * Added block black list per permission group
+ * Added black list per patterns
+* 3.4.0
+ * New API
+ * Fixed blocks hub integration
+ * Fixed list of loaded chunks after reload
+ * Use only ChunkWatcher for chunk loaded detection
+ * New version of task dispatcher
+ * Added custom class scanner
+ * Fixed null ptr when player logs off
+ * Fixed class name getter
 * 3.3.12
  * Fixed plugin reload
  * Added undo size per permission group
