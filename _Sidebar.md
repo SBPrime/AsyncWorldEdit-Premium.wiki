@@ -6,7 +6,7 @@
 ### [Roadmap](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki/Roadmap)
 ---
 ### [Commands](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki/Commands)
-### [Premissions](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki/Permissions)
+### [Permissions](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki/Permissions)
 ### [Configuration](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki/Configuration)
 ---
 ### [Lag](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki/Lag)
