@@ -4,6 +4,19 @@
 
 
 ## AsyncWorldEdit 3.x
+* 3.4.3
+ * Added clipboard injector
+ * Added clipboard format injector
+ * Added full brush injection support
+ * Added biome support for copy/paste
+ * Added biome support in MCEdit (schematic) format save/load
+ * Added biome change support (includes serializer)
+ * Refactoring of undo extent injection
+ * Fixed undo file remove
+ * Reimplemented gravity brush
+ * Added blockshub permission bypass permission
+ * Added AWE blocks whitelist bypass permission
+ * Added fill commands that work on different planes (XZ, XY, ZY, XYZ)
 * 3.4.2
  * Fixed chunk load detection
  * New undo file format
