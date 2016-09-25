@@ -5,7 +5,12 @@ All *admin* permissions start with *awe.admin.**.
 ## Management
 * **AWE.admin.reload** - grants the use of **Reload** command
 * **AWE.admin.version** - informs the user on login if the plugin is updated or not
+* **AWE.admin.blockaccess.bypass_blockshub** - bypass the BlocksHub bloack access control
+* **AWE.admin.blockaccess.bypass_whitelist** - bypass the AsyncWorldEdit block whitelist
+
+## Restriction bypass
 * **AWE.admin.queue-bypass** - bypass the maximum queue limit
+* **AWE.
 
 ## Drawing jobs management
 * **AWE.admin.jobs** - this node allows the use of **Jobs** command on another user
