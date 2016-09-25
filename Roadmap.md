@@ -3,8 +3,7 @@ This page contains all features that are planed for future versions.
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki)
 
 ## Next version
-* Full support for biomes in clipboards
-* Full support for biomes in the schematic files
+
 
 ## Future
 * Store the clipboard on disk
