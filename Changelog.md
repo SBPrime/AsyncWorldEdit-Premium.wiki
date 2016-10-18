@@ -4,6 +4,10 @@
 
 
 ## AsyncWorldEdit 3.x
+* 3.4.5
+ * Added compatibility fix for PlotSquered
+* 3.4.4
+ * Fixed potential deadlock when fast operation fails. 
 * 3.4.3
  * Added clipboard injector
  * Added clipboard format injector
