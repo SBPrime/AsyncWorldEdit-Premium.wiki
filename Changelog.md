@@ -4,6 +4,11 @@
 
 
 ## AsyncWorldEdit 3.x
+* 3.4.7
+ * Fixed TileEntities in DirectChunkAPI
+ * Fixed getClassScannerOptions on main bukkit class returning null
+* 3.4.6
+ * Added support for MC1.11r1 API
 * 3.4.5
  * Added compatibility fix for PlotSquered
 * 3.4.4
