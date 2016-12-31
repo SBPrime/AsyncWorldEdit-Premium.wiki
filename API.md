@@ -1,6 +1,5 @@
-Nothing here yet.
+For API source code, JavaDoc and documentation please go to:
 
-For now please look at the code:
 https://github.com/SBPrime/AsyncWorldEdit-API/
 
 For reference you could also look at:
