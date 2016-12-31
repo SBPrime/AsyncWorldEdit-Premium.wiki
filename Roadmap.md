@@ -13,3 +13,5 @@ This page contains all features that are planed for future versions.
 * Events instead of listeners in API notifying what's happening with the jobs
 * Add support for pasting the entire world
 * Add village and other native structure generator
+* Inject adapters to worldedit if adapter is not supported 
+* Replace WorldEdit text
