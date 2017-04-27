@@ -1,6 +1,6 @@
 AsyncWorldEdit adds additional commands to WorldEdit. To allow access to those commands you need to add specific permission nodes to your players. All extended commands permission nodes start with **awe.excommands.***
 
-## Shematic
+## Schematic
 * **awe.excommands.schematic.info** - Allows the usage of _/schematic info_ command
 * **awe.excommands.schematic.place** - Allows the usage of _/schematic place_ command
 
