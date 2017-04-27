@@ -1,6 +1,6 @@
 Administration permissions allows access to management commands and several restriction overrides. Those permission nodes should by given only to administrators.
 
-All *admin* permissions start with *awe.admin.**.
+All *admin* permissions start with **awe.admin.**.
 
 ## Management
 * **AWE.admin.reload** - grants the use of **Reload** command
