@@ -61,7 +61,7 @@ The direct chunk manipulation commands should be in this format: **/chunk \<comm
 **Warning:** _//chunk_ and _/chunk_ is a different command.
 
 | Command | Usage | Flags | Permission | Description |
-|---|---|---|---|---|---|
+|---|---|---|---|---|
 | *relight* | relight | [-v] | awe.excommands.chunk.relight | This command is used to force light recalculation for selected chunks |
 |  | | -v  | | Use the vanilla minecraft relight function |
 | *clear* | clear | | awe.excommands.chunk.clear | Removes all entities and blocks from the selected chunks |
