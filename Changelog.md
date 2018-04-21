@@ -1,5 +1,7 @@
 [Back to main page](https://github.com/SBPrime/AsyncWorldEdit-Premium/wiki)
 
+For the current changelog go [here](https://github.com/SBPrime/AsyncWorldEdit/wiki/Changelog-3.x)
+
 ## In repo (next release)
 
 
